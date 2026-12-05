@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "928312105485",
+    "project_id": "tes-login-7775a",
+    "storage_bucket": "tes-login-7775a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:928312105485:android:10202aabf74dc6e4901344",
+        "android_client_info": {
+          "package_name": "com.firebaseauthapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "928312105485-0oiu6p45a0dc8ilih176tjv3btef2sa8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.firebaseauthapp",
+            "certificate_hash": "d93d57974746493ba06f505eb825c3932ff35f88"
+          }
+        },
+        {
+          "client_id": "928312105485-u8tn02se5k5r6j8j79o20f28rh4pu3if.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6kVLs5viTlq06SDNYX5Tg7Y-mRtY2-mU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "928312105485-u8tn02se5k5r6j8j79o20f28rh4pu3if.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
